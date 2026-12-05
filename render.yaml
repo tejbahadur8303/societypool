@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: societypool-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PLATFORM_COMMISSION_BPS
+        value: 500

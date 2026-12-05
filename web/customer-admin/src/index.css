@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}

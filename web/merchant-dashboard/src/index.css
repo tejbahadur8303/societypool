@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --sp-primary: #14532d;
+  --sp-primary-light: #166534;
+  --sp-mint: #dcfce7;
+  --sp-bg: #faf9f6;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(17, 24, 39, 0.45);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
